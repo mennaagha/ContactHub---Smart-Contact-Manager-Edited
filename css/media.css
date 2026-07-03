@@ -1,0 +1,75 @@
+@media (max-width: 991px) {
+    .shape-purple { width: 300px; height: 300px; bottom: -50px; left: -50px; }
+    .shape-green { width: 250px; height: 250px; right: -50px; bottom: 0; }
+    .shape-blue { width: 200px; height: 200px; top: -50px; right: -20px; }
+}
+
+@media (max-width: 767px) {
+    .navbar h4 { font-size: 1.1rem !important; }
+    .navbar small { display: none; }
+    
+    .navbar .bg-purple { 
+        width: 35px !important; 
+        height: 35px !important; 
+        padding: 5px !important;
+    }
+    .navbar .bg-purple i { font-size: 1.1rem !important; }
+
+    .btn-purple { 
+        padding: 6px 12px !important; 
+        font-size: 0.8rem !important; 
+    }
+    .btn-purple i { display: none; } 
+    
+    .nav-icon { 
+        width: 30px; 
+        height: 30px; 
+        font-size: 1rem !important; 
+    }
+    .navbar img { 
+        width: 30px !important; 
+        height: 30px !important; 
+    }
+    .navbar .gap-3 { gap: 8px !important; } 
+
+    h3#totalCount, h3#favCount, h3#emCount {
+        font-size: 1.3rem !important;
+    }
+    .contact-card h6 { font-size: 0.95rem !important; }
+    .contact-card small, .contact-card .text-muted { font-size: 0.75rem !important; }
+    
+    .btn-action-circle {
+        width: 30px;
+        height: 30px;
+    }
+}
+
+@media (max-width: 991px) {
+    .shape-purple { width: 300px; height: 300px; bottom: -50px; left: -50px; }
+    .shape-green { width: 250px; height: 250px; right: -50px; bottom: 0; }
+    .shape-blue { width: 200px; height: 200px; top: -50px; right: -20px; }
+}
+
+@media (max-width: 767px) {
+    .navbar h4 { font-size: 1.1rem !important; }
+    
+    .navbar .bg-purple { 
+        width: 35px !important; 
+        height: 35px !important; 
+        padding: 5px !important;
+    }
+    .navbar .bg-purple i { font-size: 1.1rem !important; }
+    .btn-purple { 
+        padding: 6px 12px !important; 
+        font-size: 0.85rem !important; 
+    }
+    
+    .nav-icon { width: 30px; height: 30px; font-size: 1rem !important; }
+    .navbar img { width: 30px !important; height: 30px !important; }
+    .navbar .gap-3 { gap: 10px !important; }
+    h3#totalCount, h3#favCount, h3#emCount {
+        font-size: 1.3rem !important;
+    }
+    .contact-card h6 { font-size: 0.95rem !important; }
+    .contact-card small, .contact-card .text-muted { font-size: 0.75rem !important; }
+}
